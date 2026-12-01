@@ -231,7 +231,13 @@ footer {
 
 .image-container {
   position: relative;
-  margin-bottom: 350px;
+  margin-bottom: 0;
+}
+
+.image-visual {
+  position: relative;
+  height: auto;
+  margin-bottom: 0;
 }
 
 .image-house {
@@ -253,12 +259,15 @@ footer {
 }
 
 .text-presentation {
-  position: absolute;
-  top: 105%;
-  left: 48%;
+  position: relative;
   width: 52%;
+  margin-left: 48%;
   padding: 10px;
   margin-top: 10px;
+  margin-bottom: 60px;
+}
+.text-presentation p {
+  margin-bottom: 1rem;
 }
 
 @media (max-width: 1370px) {
@@ -279,6 +288,7 @@ footer {
     top: 0;
     left: 0;
     width: 100%;
+    margin-left: 0;
     padding: 0;
   }
 }
